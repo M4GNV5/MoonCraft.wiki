@@ -23,7 +23,7 @@ timer.start();
 
 function adCpl()
 {
-    require("util.command")("say check out CPL at https://github.com/M4GNV5/CPL");
+    require("util.command")("say check out CPL: https://github.com/M4GNV5/CPL");
 }
 ```
 
