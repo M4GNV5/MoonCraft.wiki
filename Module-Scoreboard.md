@@ -48,14 +48,14 @@ creates an instance of `team`
 
 
 
-##Examples
+##Example
 ```javascript
 import("scoreboard");
 
-object coins = scoreboard("coins", "dummy");
-object teamRed = team("red");
+object coins = scoreboard.objective("coins", "dummy");
+object teamRed = scoreboard.team("red");
 
-object teamRedCoins = score(coins, @e[team=red]);
+object teamRedCoins = scoreboard.score(coins, @e[team=red]);
 int startCoins = 42;
 
 teamRedCoins += startCoins;
