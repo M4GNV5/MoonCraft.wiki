@@ -15,7 +15,7 @@ import("scoreboard");
 object coins = scoreboard("coins", "dummy");
 object teamRed = team("red");
 
-object teamRedCoins = score(coins, teamRed.getSelector()); //@e[team=red]
+object teamRedCoins = score(coins, @e[team=red]);
 int startCoins = 42;
 
 teamRedCoins += startCoins;
