@@ -1,11 +1,11 @@
 ##Member
-- objective [line 3-7](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L3-L7)
-- score [line 8-14](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L8-L14)
-- display
- - belowName [line 17-23](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L17-L23)
- - sidebar [line 24-30](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L24-L30)
- - list [line 31-37](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L31-L37)
-- team [line 41-64](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L41-L64)
+- `objective` object [line 3-7](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L3-L7)
+- `score` object [line 8-14](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L8-L14)
+- `display` object [line 16-37](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L16-L37)
+ - `belowName` void [line 17-23](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L17-L23)
+ - `sidebar` void [line 24-30](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L24-L30)
+ - `list` void [line 31-37](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L31-L37)
+- `team` object [line 41-64](https://github.com/M4GNV5/CPL/blob/master/src/api/scoreboard.js#L41-L64)
 
 
 ###objective
