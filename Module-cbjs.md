@@ -7,7 +7,8 @@ For this example lets say we want to use [Util.Timer](https://github.com/M4GNV5/
 object Timer = require("Util.Timer");
 
 //next we need to create an instance of Util.Timer (or Timer as we named it)
-//therefore we can import construct, a function for creating instances of CommandblocksJS classes
+//therefore we need to import "construct"
+//a function for creating instances of CommandblocksJS classes
 import("construct");
 
 //function construct(object cbjsFunction, ...object args)
