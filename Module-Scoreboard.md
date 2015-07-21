@@ -42,6 +42,7 @@ displays `objective` in displayslot `list`
 ###team
 ```javascript
 function team(string name, [string displayName])
+```
 
 creates an instance of `team`
 
