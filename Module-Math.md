@@ -12,7 +12,7 @@
 ```javascript
 function random()
 ```
-outputs a random value based on the `randomSeed` and sets `randomSeed` to the generated value
+returns a random value based on the `randomSeed` and sets `randomSeed` to the generated value
 
 ###randomSeed
 ```javascript
