@@ -8,49 +8,49 @@
 - `sqrt` fixed [line 92-106](https://github.com/M4GNV5/CPL/blob/master/src/api/math.js#L92-L106)
 - `factorial` fixed [line 108-129](https://github.com/M4GNV5/CPL/blob/master/src/api/math.js#L108-L129)
 
-##random
+###random
 ```javascript
 function random()
 ```
 outputs a random value based on the `randomSeed` and sets `randomSeed` to the generated value
 
-##randomSeed
+###randomSeed
 ```javascript
 function randomSeed(int seed)
 ```
 sets the random seed for `random`
 
-##pi
+###pi
 ```javascript
 function pi()
 ```
 returns `3.14`
 
-##euler
+###euler
 ```javascript
 function euler()
 ```
 returns `2.72`
 
-##pow
+###pow
 ```javascript
 function pow(int|fixed base, int|fixed exponent)
 ```
 returns the result of `base ^ exponent`
 
-##sin
+###sin
 ```javascript
 function sin(fixed value)
 ```
 returns the sine of `value`
 
-##sqrt
+###sqrt
 ```javascript
 function sqrt(int|fixed value)
 ```
 returns the square root of `value`
 
-##factorial
+###factorial
 ```javascript
 function factorial(int|fixed value)
 ```
